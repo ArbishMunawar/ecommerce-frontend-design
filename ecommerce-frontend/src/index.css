@@ -1,0 +1,26 @@
+@import "tailwindcss";
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout main {
+  flex-grow: 1;
+}
+
+@theme {
+  --color-azure-blue: #0D6EFD;
+  --color-graybg: #F7FAFC;
+  --color-darkGray: #505050;
+  --color-iceBlue:#E5F1FF;
+ }
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;     
+}

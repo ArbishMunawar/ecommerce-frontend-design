@@ -1,0 +1,752 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "GoPro Action Camera",
+      "category": "Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Cameras",
+
+      "price": 99.5,
+      "oldPrice": 112.8,
+
+      "priceTiers": [
+        { "minQty": 1, "price": 99.5 },
+        { "minQty": 10, "price": 95.0 },
+        { "minQty": 50, "price": 89.0 }
+      ],
+
+      "rating": 4.5,
+      "reviewsCount": 75,
+      "sold": 210,
+      "stock": 20,
+      "inStock": true,
+
+      "image": "/images/Camera.png",
+
+      "brand": "GoPro",
+      "color": "Black",
+
+      "description": "High-performance GoPro action camera with ultra HD recording, waterproof body, and wide-angle lens for adventure shooting.",
+
+      "features": [
+        "4K Ultra HD recording",
+        "Waterproof up to 10m",
+        "Wide angle lens",
+        "Image stabilization"
+      ],
+
+      "specifications": {
+        "price": "Negotiable",
+        "type": "Action Camera",
+        "material": "Plastic & Metal",
+        "design": "Compact rugged design",
+        "customization": "Custom packaging available",
+        "protection": "Buyer protection",
+        "warranty": "1 year warranty"
+      },
+
+      "detailsTable": {
+        "model": "GP-AC2024",
+        "style": "Sport camera",
+        "certificate": "CE, ISO-9001",
+        "size": "59 × 41 × 30 mm",
+        "memory": "Supports up to 256GB"
+      },
+
+      "supplier": {
+        "name": "Guanqi Trading LLC",
+        "location": "Germany, Berlin",
+        "verified": true,
+        "shipping": "Worldwide shipping",
+        "logo": "G"
+      },
+
+      "isRecommended": true
+    },
+    {
+      "id": 3,
+      "title": "Smartphone Mini",
+      "category": "Smartphones",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Mobile Phones",
+      "price": 99.5,
+      "oldPrice": 118,
+      "priceTiers": [{ "minQty": 1, "price": 99.5 }],
+      "rating": 4.5,
+      "reviewsCount": 75,
+      "sold": 180,
+      "stock": 18,
+      "inStock": true,
+      "image": "/images/mobile.png",
+      "images": ["/images/mobile.png"],
+      "brand": "Apple",
+      "color": "Blue",
+      "description": "Compact smartphone with smooth performance.",
+      "features": ["Compact size", "Fast charging"],
+      "specifications": {
+        "type": "Smartphone",
+        "warranty": "1 year"
+      },
+      "detailsTable": {
+        "model": "APL-MINI"
+      },
+      "supplier": {
+        "name": "Apple Store",
+        "location": "USA",
+        "verified": true
+      },
+      "isRecommended": false
+    },
+
+    {
+      "id": 4,
+      "title": "Mirrorless Camera",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Cameras",
+      "price": 99.5,
+      "oldPrice": 118,
+        "priceTiers": [
+        { "minQty": 1, "price": 99.5 },
+        { "minQty": 10, "price": 95.0 },
+        { "minQty": 50, "price": 89.0 }
+      ],
+      "rating": 4.5,
+      "reviewsCount": 75,
+      "sold": 240,
+      "stock": 12,
+      "inStock": true,
+      "image": "/images/Camera.png",
+      "images": ["/images/Camera.png"],
+      "brand": "Canon",
+      "color": "Black",
+      "description": "Professional mirrorless camera with interchangeable lenses.",
+      "features": ["4K video", "Fast autofocus"],
+      "specifications": {
+        "type": "Camera",
+        "warranty": "2 years"
+      },
+      "detailsTable": {
+        "model": "CN-ML"
+      },
+      "supplier": {
+        "name": "Canon",
+        "location": "Japan",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+
+    {
+      "id": 5,
+      "title": "Laptop Pro 15”",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Laptops",
+      "price": 99.5,
+      "oldPrice": 118,
+        "priceTiers": [
+        { "minQty": 1, "price": 99.5 },
+        { "minQty": 10, "price": 95.0 },
+        { "minQty": 50, "price": 89.0 }
+      ],
+      "rating": 4.5,
+      "reviewsCount": 75,
+      "sold": 310,
+      "stock": 10,
+      "inStock": true,
+      "image": "/images/laptop.png",
+      "images": ["/images/laptop.png"],
+      "brand": "Apple",
+      "color": "Gray",
+      "description": "High-performance laptop for professionals.",
+      "features": ["Retina display", "SSD storage"],
+      "specifications": {
+        "type": "Laptop",
+        "warranty": "1 year"
+      },
+      "detailsTable": {
+        "model": "APL-LP15"
+      },
+      "supplier": {
+        "name": "Apple Store",
+        "location": "USA",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+
+    {
+      "id": 6,
+      "title": "Smart Watch Series 7",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Wearables",
+      "price": 99.5,
+      "oldPrice": 118,
+        "priceTiers": [
+        { "minQty": 1, "price": 99.5 },
+        { "minQty": 10, "price": 95.0 },
+        { "minQty": 50, "price": 89.0 }
+      ],
+      "rating": 4.5,
+      "reviewsCount": 75,
+      "sold": 410,
+      "stock": 22,
+      "inStock": true,
+      "image": "/images/watch.png",
+      "images": ["/images/watch.png"],
+      "brand": "Apple",
+      "color": "Silver",
+      "description": "Smartwatch with health and fitness tracking.",
+      "features": ["Heart rate", "GPS"],
+      "specifications": {
+        "type": "Smart Watch",
+        "warranty": "1 year"
+      },
+      "detailsTable": {
+        "model": "APL-W7"
+      },
+      "supplier": {
+        "name": "Apple Store",
+        "location": "USA",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 7,
+      "title": "Men’s Polo T-Shirt",
+      "category": "Fashion",
+      "uiCategory": "Clothes and wear",
+      "subcategory": "Wearables",
+      "price": 10.3,
+      "oldPrice": 15,
+      "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "rating": 4.5,
+      "reviewsCount": 75,
+      "sold": 500,
+      "stock": 40,
+      "inStock": true,
+      "image": "/images/tshirt.png",
+      "images": ["/images/tshirt.png"],
+      "brand": "FashionHub",
+      "color": "Blue",
+      "description": "Classic men’s polo t-shirt made with breathable cotton fabric.",
+      "features": ["100% Cotton", "Comfort Fit", "Machine Washable"],
+      "specifications": {
+        "material": "Cotton",
+        "fit": "Regular",
+        "sleeve": "Half Sleeve"
+      },
+      "supplier": {
+        "name": "FashionHub Store",
+        "location": "Bangladesh",
+        "verified": true
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 8,
+      "title": "Men’s Winter Coat",
+      "category": "Fashion",
+      "uiCategory": "Clothes and wear",
+      "subcategory": "Wearables",
+      "price": 10.3,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "oldPrice": 18,
+      "rating": 4.2,
+      "reviewsCount": 48,
+      "sold": 220,
+      "stock": 25,
+      "inStock": true,
+      "image": "/images/mancoat.png",
+      "images": ["/images/mancoat.png"],
+      "brand": "WinterPro",
+      "color": "Brown",
+      "description": "Warm and stylish winter coat designed for cold climates.",
+      "features": ["Thermal insulation", "Wind resistant"],
+      "specifications": {
+        "material": "Polyester",
+        "closure": "Zipper"
+      },
+      "supplier": {
+        "name": "WinterPro",
+        "location": "China",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 9,
+      "title": "Men’s Formal Blazer",
+      "category": "Fashion",
+      "uiCategory": "Clothes and wear",
+      "subcategory": "Wearables",
+      "price": 10.3,
+      "oldPrice": 16,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "rating": 4.1,
+      "reviewsCount": 36,
+      "sold": 150,
+      "stock": 18,
+      "inStock": true,
+      "image": "/images/blazer.png",
+      "images": ["/images/blazer.png"],
+      "brand": "GentStyle",
+      "color": "Navy Blue",
+      "description": "Elegant men’s formal blazer suitable for office and events.",
+      "features": ["Slim fit", "Wrinkle resistant"],
+      "specifications": {
+        "material": "Poly-viscose",
+        "fit": "Slim"
+      },
+      "supplier": {
+        "name": "GentStyle",
+        "location": "India",
+        "verified": true
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 10,
+      "title": "Leather Travel Wallet",
+      "category": "Accessories",
+      "uiCategory": "Clothes and wear",
+      "subcategory": "Wallets",
+      "price": 34,
+      "oldPrice": 45,
+      "rating": 4.3,
+      "reviewsCount": 62,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "sold": 310,
+      "stock": 30,
+      "inStock": true,
+      "image": "/images/wallet.png",
+      "images": ["/images/wallet.png"],
+      "brand": "LeatherCraft",
+      "color": "Blue",
+      "description": "Premium leather wallet with multiple compartments for travel.",
+      "features": ["Genuine leather", "RFID protection"],
+      "specifications": {
+        "material": "Leather",
+        "slots": "8 card slots"
+      },
+      "supplier": {
+        "name": "LeatherCraft",
+        "location": "Italy",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 11,
+      "title": "Leather Backpack",
+      "category": "Bags",
+      "uiCategory": "Clothes and wear",
+      "subcategory": "Wallets",
+      "price": 99,
+      "oldPrice": 129,
+      "rating": 4.6,
+      "reviewsCount": 41,
+      "sold": 120,
+      "stock": 14,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "inStock": true,
+      "image": "/images/jeansbag.png",
+      "images": ["/images/jeansbag.png"],
+      "brand": "UrbanPack",
+      "color": "Blue",
+      "description": "Durable leather backpack suitable for work and travel.",
+      "features": ["Laptop compartment", "Water resistant"],
+      "specifications": {
+        "material": "Leather",
+        "capacity": "20L"
+      },
+      "supplier": {
+        "name": "UrbanPack",
+        "location": "USA",
+        "verified": true
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 12,
+      "title": "Wireless Gaming Headset",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Headphones",
+      "price": 89.99,
+      "oldPrice": 110,
+      "rating": 4.4,
+      "reviewsCount": 88,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "sold": 420,
+      "stock": 20,
+      "inStock": true,
+      "image": "/images/headphone.png",
+      "images": ["/images/headphone.png"],
+      "brand": "HyperX",
+      "color": "White",
+      "description": "Wireless gaming headset with immersive surround sound.",
+      "features": ["Noise cancellation", "Low latency"],
+      "specifications": {
+        "connectivity": "Wireless",
+        "battery": "20 hours"
+      },
+      "supplier": {
+        "name": "HyperX",
+        "location": "USA",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 13,
+      "title": "Smart Watch Modern",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Wearables",
+      "price": 10.3,
+      "oldPrice": 15,
+      "rating": 4,
+      "reviewsCount": 29,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "sold": 260,
+      "stock": 35,
+      "inStock": true,
+      "image": "/images/watch.png",
+      "images": ["/images/watch.png"],
+      "brand": "TimeTech",
+      "color": "Silver",
+      "description": "Modern smartwatch with fitness tracking features.",
+      "features": ["Step counter", "Sleep tracking"],
+      "specifications": {
+        "battery": "5 days",
+        "display": "Touch"
+      },
+      "supplier": {
+        "name": "TimeTech",
+        "location": "China",
+        "verified": true
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 14,
+      "title": "Ceramic Kitchen Jar",
+      "category": "Home & Outdoor",
+      "uiCategory": "Home interiors",
+      "subcategory": "Kitchen ",
+      "price": 10.3,
+      "oldPrice": 15,
+      "rating": 4.1,
+      "reviewsCount": 32,
+      "sold": 280,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "stock": 50,
+      "inStock": true,
+      "image": "/images/traveljar.png",
+      "images": ["/images/traveljar.png"],
+      "color": "Brown",
+      "description": "Durable ceramic kitchen jar ideal for storing spices and dry food.",
+      "features": ["Ceramic material", "Airtight lid"],
+      "supplier": {
+        "name": "HomeWare Co.",
+        "location": "China",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 15,
+      "title": "Coffee Maker Kettle",
+      "category": "Home & Outdoor",
+      "uiCategory": "Home interiors",
+      "subcategory": "Kitchen ",
+      "price": 80.95,
+      "oldPrice": 99,
+      "rating": 4.5,
+      "reviewsCount": 64,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "sold": 190,
+      "stock": 16,
+      "inStock": true,
+      "image": "/images/coffeemaker.png",
+      "color": "Black",
+      "description": "Electric coffee maker kettle with fast heating and auto shut-off.",
+      "features": ["Fast boiling", "Auto shut-off"],
+      "supplier": {
+        "name": "KitchenPro",
+        "location": "Germany",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 16,
+      "title": "Soft Chair",
+      "category": "Home & Outdoor",
+      "uiCategory": "Home interiors",
+      "subcategory": "Furniture",
+      "price": 19,
+      "rating": 4.0,
+      "reviewsCount": 21,
+      "sold": 120,
+      "stock": 30,
+      "inStock": true,
+      "image": "/images/sofa.png",
+      "images": ["/images/sofa.png"],
+      "color": "Gray",
+      "description": "Comfortable soft chair suitable for living rooms and lounges.",
+      "features": ["Soft cushion", "Strong frame"],
+      "supplier": {
+        "name": "Comfort Living",
+        "location": "India",
+        "verified": false
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 17,
+      "title": "Lamp",
+      "category": "Home & Outdoor",
+      "uiCategory": "Home interiors",
+      "subcategory": "Lighting",
+      "price": 19,
+      "rating": 4.3,
+      "reviewsCount": 40,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "sold": 210,
+      "stock": 45,
+      "inStock": true,
+      "image": "/images/lamp.png",
+      "images": ["/images/lamp.png"],
+      "color": "White",
+      "description": "Modern table lamp with warm lighting for home decor.",
+      "features": ["Energy saving", "Modern design"],
+      "supplier": {
+        "name": "BrightHome",
+        "location": "China",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 18,
+      "title": "Kitchen Dishes",
+      "category": "Home & Outdoor",
+      "uiCategory": "Home interiors",
+      "subcategory": "Kitchen",
+      "price": 19,
+      "rating": 4.0,
+      "reviewsCount": 18,
+      "sold": 140,
+
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "stock": 60,
+      "inStock": true,
+      "image": "/images/dish.png",
+      "images": ["/images/dish.png"],
+      "color": "White",
+      "description": "Complete kitchen dish set suitable for daily use.",
+      "features": ["Dishwasher safe", "Durable"],
+      "supplier": {
+        "name": "Kitchen Essentials",
+        "location": "Turkey",
+        "verified": false
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 19,
+      "title": "Coffee Maker",
+      "category": "Home & Outdoor",
+      "uiCategory": "Home interiors",
+      "subcategory": "Kitchen ",
+      "price": 10,
+      "rating": 3.9,
+      "reviewsCount": 15,
+      "sold": 90,
+      "stock": 35,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "inStock": true,
+      "image": "/images/coffeemaker.png",
+      "images": ["/images/coffeemaker.png"],
+      "color": "Black",
+      "description": "Compact coffee maker suitable for home and office use.",
+      "features": ["Compact size", "Easy to clean"],
+      "supplier": {
+        "name": "Daily Brew",
+        "location": "China",
+        "verified": false
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 20,
+      "title": "Smart Watch",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Wearables",
+      "price": 19,
+      "rating": 4.2,
+      "reviewsCount": 55,
+      "sold": 340,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "stock": 28,
+      "inStock": true,
+      "image": "/images/watch.png",
+      "images": ["/images/watch.png"],
+      "color": "Black",
+      "description": "Smartwatch with health tracking and notifications.",
+      "features": ["Heart rate monitor", "Fitness tracking"],
+      "supplier": {
+        "name": "TimeTech",
+        "location": "China",
+        "verified": true
+      },
+      "isRecommended": true
+    },
+    {
+      "id": 21,
+      "title": "Camera",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Cameras",
+      "price": 89,
+      "rating": 4.4,
+      "reviewsCount": 72,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "sold": 260,
+      "stock": 14,
+      "inStock": true,
+      "image": "/images/Camera.png",
+      "images": ["/images/Camera.png"],
+      "color": "Black",
+      "description": "High quality digital camera for photography lovers.",
+      "features": ["HD recording", "Optical zoom"],
+      "supplier": {
+        "name": "PhotoGear",
+        "location": "Japan",
+        "verified": true
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 22,
+      "title": "Headphones",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Headphones",
+      "price": 10,
+      "rating": 3.8,
+      "reviewsCount": 20,
+      "sold": 150,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "stock": 40,
+      "inStock": true,
+      "image": "/images/headphone1.png",
+      "images": ["/images/headphone1.png"],
+      "color": "Black",
+      "description": "Wired headphones with clear sound quality.",
+      "features": ["Clear audio", "Lightweight"],
+      "supplier": {
+        "name": "SoundMax",
+        "location": "China",
+        "verified": false
+      },
+      "isRecommended": false
+    },
+    {
+      "id": 23,
+      "title": "Laptop",
+      "category": "Consumer Electronics",
+      "uiCategory": "Computer and tech",
+      "subcategory": "Laptops",
+      "price": 340,
+      "rating": 4.6,
+      "reviewsCount": 98,
+      "sold": 410,
+       "priceTiers": [
+        { "minQty": 1, "price": 10.3 },
+        { "minQty": 10, "price": 9.5 },
+        { "minQty": 50, "price": 8.9 }
+      ],
+      "stock": 9,
+      "inStock": true,
+      "image": "/images/laptop.png",
+      "images": ["/images/laptop.png"],
+      "color": "Gray",
+      "description": "High-performance laptop suitable for work and entertainment.",
+      "features": ["Fast processor", "Long battery life"],
+      "supplier": {
+        "name": "TechWorld",
+        "location": "USA",
+        "verified": true
+      },
+      "isRecommended": false
+    }
+  ]
+}
